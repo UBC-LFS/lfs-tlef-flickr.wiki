@@ -1,6 +1,7 @@
 # 3.0
 - [Bug Fix] - Fixed Select-Search bar positioning on Safari 
 - [Bug Fix] - Center photogrid on mobile 
+- [Bug Fix] - Installed Legacy Bootstrap to work with UBC CMS site
 - [Enhancement] - Responsive descriptions with visibility enhancements  
 - [Enhancement] - Sort photo grid by title 
 
