@@ -1,1 +1,1 @@
-Welcome to the lfs-tlef-flickr wiki!
+![ubc-lfs](http://lfs-gradconf.sites.olt.ubc.ca/files/2013/10/LandFoodSystems_600w.png)
