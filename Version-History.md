@@ -1,6 +1,8 @@
 # 4.0
 - [Bug Fix] - Photos are responsively cropped on photo grid 
 - [Bug Fix] - Photos are responsively adjusted based on screen size 
+- [Bug Fix] - Descriptions scale responsively
+- [Enhancement] - Restructure data set to support multiple albums 
 - [Enhancement] - Version with no search  
 
 # 3.0
