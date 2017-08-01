@@ -1,3 +1,6 @@
+# 5.0
+- [Enhancement] - React Routing support for multiple albums  
+
 # 4.0
 - [Bug Fix] - Photos are responsively cropped on photo grid 
 - [Bug Fix] - Photos are responsively adjusted based on screen size 
