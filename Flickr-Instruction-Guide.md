@@ -10,7 +10,7 @@ Click the upload Icon located at the top of the website:<br />
 Follow the instructions to upload the images. You can either drag the images into the web browser, or click the 'Choose photos and videos to upload' button to browse through your computer files.
 <br /><br /><br />
 ![Flickr Upload Highlight](https://github.com/UBC-LFS/lfs-tlef-flickr/blob/master/read_me_assets/flickrImageDrag2.jpg)
-(Optional) After adding your initial image, you can continue to add more images by dragging images into the web browser, or by clicking the 'Add' button, highlighted in yellow, to browse through your computer files:
+(Optional) After adding your initial image, you can continue to add more images by dragging images into the web browser, or by clicking the 'Add' button (highlighted in yellow), to browse through your computer files:
 <br /><br />
 Click on a photo to edit the photo's description, tags, viewing privacy, and which album you want the photo to be in (highlighted in orange):
 
