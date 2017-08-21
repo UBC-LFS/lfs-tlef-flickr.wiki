@@ -16,7 +16,7 @@ Follow the instructions to upload the images. You can either drag the images int
 <br />
 
 Click on a photo to edit the photo's description, tags, viewing privacy, and which album you want the photo to be in (highlighted in orange):
-
+<br />
 
 **Choosing upload album**:
 Choose album or albums you want images to be included and click done, or create a new album for the image.
