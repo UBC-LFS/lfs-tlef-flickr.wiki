@@ -2,7 +2,8 @@
 Go to [Flickr Website](https://www.flickr.com/) and log into your account.
 Click this link to access your personal album and photos:<br />
 ![Flickr Access Personal File](https://github.com/UBC-LFS/lfs-tlef-flickr/blob/master/read_me_assets/flickrAccessPersonalFile.JPG)
-<br /><br />
+<br />
+
 ## Add Images to Flickr Website
 Click the upload Icon located at the top of the website:<br />
 ![Image Upload Button](https://github.com/UBC-LFS/lfs-tlef-flickr/blob/master/read_me_assets/flickrImageUploadButton.JPG)
@@ -20,6 +21,8 @@ Click on a photo to edit the photo's description, tags, viewing privacy, and whi
 
 **Choosing upload album**:
 Choose album or albums you want images to be included and click done, or create a new album for the image.
+<br />
 
 After you have completed, click upload photo at top right corner (highlighted in red).
+<br />
 
