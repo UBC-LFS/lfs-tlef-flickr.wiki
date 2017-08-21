@@ -14,3 +14,11 @@ Follow the instructions to upload the images. You can either drag the images int
 (Optional) After adding your initial image, you can continue to add more images by dragging images into the web browser, or by clicking the 'Add' button, highlighted in yellow, to browse through your computer files:
 
 
+Click on each individual photos to add description, tags, and which album you want the photo to be in (highlighted in orange):
+
+
+**Choosing upload album**:
+Choose album or albums you want images to be included and click done, or create a new album for the image.
+
+
+After you have completed, click upload photo at top right corner.
