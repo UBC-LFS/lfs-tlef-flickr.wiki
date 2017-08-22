@@ -86,6 +86,15 @@ Example:
 
 ![Google Sheets](https://github.com/UBC-LFS/lfs-tlef-flickr/blob/master/read_me_assets/sheetsDefinitions.jpg) 
 
+## Styles
+
+Your application supports the following styles for definitions: 
+* Bold 
+* Italic 
+* Underline 
+* Strikeout 
+* Yellow Highlighting 
+
 ## Contact
 
 For assistance please contact Justin Lee at justin.lee@ubc.ca
