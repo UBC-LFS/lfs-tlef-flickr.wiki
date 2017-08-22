@@ -49,15 +49,15 @@ Flickr will automatically turn URL links into HTML code for your application to 
 
 ![Flickr URL description](https://github.com/UBC-LFS/lfs-tlef-flickr/blob/master/read_me_assets/flickrURLApp.jpg)
 
-If you would like hyperlinks in the photo description, please leave the HTML untouched. 
+If you would like hyperlinks in the photo description, **please leave the HTML untouched**. 
 
 ![Flickr URL description](https://github.com/UBC-LFS/lfs-tlef-flickr/blob/master/read_me_assets/flickrURLHTML.jpg)
 
 ## Tagging Guidelines
 
-Your application has the ability to search by tags. By adding tags, you can allow users to show specific subsets of the album related to the tag. You have the option to add multiple tags so specific photos can show in multiple tag searches. Please try to keep tags as minimal and relevant as possible. 
+Your application has the ability to search by tags. By adding tags, you can allow users to show specific subsets of the album related to the tag. You have the option to add multiple tags so specific photos can show in multiple tag searches. Please try to keep tags as **minimal** and **relevant** as possible. 
 
-The application will display tags in order of highest number of photos to lowest 
+The application will display tags in order of highest number of photos to lowest: 
 
 ![Flickr URL description](https://github.com/UBC-LFS/lfs-tlef-flickr/blob/master/read_me_assets/flickrTagging.jpg)
 
