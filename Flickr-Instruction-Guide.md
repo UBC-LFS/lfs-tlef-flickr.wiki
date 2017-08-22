@@ -5,7 +5,7 @@ Click this link to access your personal album and photos:<br />
 <br /><br />
 
 View and manage your albums by clicking the Albums tab.
-![Flickr Access Personal File](https://github.com/UBC-LFS/lfs-tlef-flickr/blob/master/read_me_assets/flickrAlbumManagement.JPG)
+![Flickr Access Personal File](https://github.com/UBC-LFS/lfs-tlef-flickr/blob/master/read_me_assets/flickrAlbumManagement.jpg)
 <br /><br />
 
 ## Add Images to Flickr Website
