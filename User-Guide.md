@@ -1,3 +1,9 @@
+# Table of Contents
+
+* [Images Guide](#flickr-guide)
+* [Definitions Guide](#google-sheets-guide)
+* [Contact](#contact)
+
 # Flickr Guide
 
 * [Login](#login-flickr-website)
