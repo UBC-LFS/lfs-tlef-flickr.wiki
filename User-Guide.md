@@ -1,7 +1,7 @@
 # Table of Contents
 
-* [Images Guide](#flickr-guide)
-* [Definitions Guide](#google-sheets-guide)
+* [Flickr Guide](#flickr-guide)
+* [Google Sheets Guide](#google-sheets-guide)
 * [Contact](#contact)
 
 # Flickr Guide
@@ -57,7 +57,7 @@ Flickr will automatically turn URL links into HTML code for your application to 
 
 If you would like hyperlinks in the photo description, **please leave the HTML untouched**. 
 
-![Flickr URL description](https://github.com/UBC-LFS/lfs-tlef-flickr/blob/master/read_me_assets/flickrURLHTML.jpg)
+![Flickr URL HTML Description](https://github.com/UBC-LFS/lfs-tlef-flickr/blob/master/read_me_assets/flickrURLHTML.jpg)
 
 ## Tagging Guidelines
 
@@ -69,10 +69,22 @@ Best practices for tags:
 
 The application will display tags in order of highest number of photos to lowest: 
 
-![Flickr URL description](https://github.com/UBC-LFS/lfs-tlef-flickr/blob/master/read_me_assets/flickrTagging.jpg)
+![Flickr Tags](https://github.com/UBC-LFS/lfs-tlef-flickr/blob/master/read_me_assets/flickrTagging.jpg)
 
 
-## Google Sheets Guide
+# Google Sheets Guide
+
+## Access 
+
+For your application's specific Google Sheets, please contact Justin Lee at justin.lee@ubc.ca to gain write access. 
+
+## Adding New Terms
+
+Your Google sheets will only have two columns: Term and Definitions. Please type in the term and the entire definitions in the same row. Continue adding additional terms/definitions on the next rows. 
+
+Example: 
+
+![Google Sheets](https://github.com/UBC-LFS/lfs-tlef-flickr/blob/master/read_me_assets/sheetsDefinitions.jpg) 
 
 ## Contact
 
