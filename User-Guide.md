@@ -68,3 +68,8 @@ The application will display tags in order of highest number of photos to lowest
 ![Flickr URL description](https://github.com/UBC-LFS/lfs-tlef-flickr/blob/master/read_me_assets/flickrTagging.jpg)
 
 
+## Google Sheets Guide
+
+## Contact
+
+For assistance please contact Justin Lee at justin.lee@ubc.ca
