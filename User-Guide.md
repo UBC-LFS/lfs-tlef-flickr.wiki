@@ -1,3 +1,10 @@
+# Flickr Guide
+
+* [Login](#login-flickr-website)
+* [Uploading](#uploading-images-to-flickr-website)
+* Guidelines
+* [Description](#description-guidelines)
+
 ## Login Flickr Website
 Go to [Flickr Website](https://www.flickr.com/) and log into your account.
 Click this link to access your personal album and photos:<br />
@@ -45,6 +52,6 @@ If you would like hyperlinks in the photo description, please leave the HTML unt
 
 ![Flickr URL description](https://github.com/UBC-LFS/lfs-tlef-flickr/blob/master/read_me_assets/flickrURLHTML.jpg)
 
-
+## Tagging Guidelines
 
 
