@@ -3,7 +3,8 @@
 * [Login](#login-flickr-website)
 * [Uploading](#uploading-images-to-flickr-website)
 * Guidelines
-* [Description](#description-guidelines)
+    * [Description](#description-guidelines)
+    * [Tagging](#tagging-guidelines)
 
 ## Login Flickr Website
 Go to [Flickr Website](https://www.flickr.com/) and log into your account.
