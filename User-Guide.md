@@ -74,6 +74,10 @@ The application will display tags in order of highest number of photos to lowest
 
 # Google Sheets Guide
 
+* [Access](#access)
+* [Adding New Terms](#adding-new-terms)
+* [Styling Guideline](#styling-guideline)
+
 ## Access 
 
 For your application's specific Google Sheets, please contact Justin Lee at justin.lee@ubc.ca to gain write access. 
@@ -86,7 +90,7 @@ Example:
 
 ![Google Sheets](https://github.com/UBC-LFS/lfs-tlef-flickr/blob/master/read_me_assets/sheetsDefinitions.jpg) 
 
-## Styles
+## Styling Guideline
 
 Your application supports the following styles for definitions: 
 * Bold 
