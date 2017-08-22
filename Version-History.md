@@ -1,5 +1,9 @@
 # 5.0
 - [Enhancement] - React Routing support for multiple albums  
+- [Enhancement] - Definitions modals to photo descriptions 
+- [Enhancement] - Swipe photos on mobile
+- [Bug Fix] - Responsive lightbox and descriptions 
+
 
 # 4.0
 - [Bug Fix] - Photos are responsively cropped on photo grid 
