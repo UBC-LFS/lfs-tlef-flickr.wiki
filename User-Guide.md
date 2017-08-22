@@ -2,6 +2,7 @@
 
 * [Flickr Guide](#flickr-guide)
 * [Google Sheets Guide](#google-sheets-guide)
+* [Application Functionality](#application-functionality )
 * [Contact](#contact)
 
 # Flickr Guide
@@ -98,6 +99,15 @@ Your application supports the following styles for definitions:
 * Underline 
 * Strikeout 
 * Yellow Highlighting 
+
+# Application Functionality 
+
+## Search bar 
+
+* **Word-Search:** Filters photos by the matching key-word on the photo titles and descriptions
+* **Tag-Search:** Filters photos by the matching Flickr photo tags 
+
+_Both searches can be used in conjunction._
 
 ## Contact
 
