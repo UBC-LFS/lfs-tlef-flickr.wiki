@@ -16,22 +16,22 @@
 ## Login Flickr Website
 Go to [Flickr Website](https://www.flickr.com/) and log into your account.
 Click this link to access your personal album and photos:<br />
-![Flickr Access Personal File](https://github.com/UBC-LFS/lfs-tlef-flickr/blob/master/read_me_assets/flickrAccessPersonalFile.JPG)
+![Flickr Access Personal File](https://github.com/UBC-LFS/lfs-tlef-flickr/blob/master/src/assets/flickrAccessPersonalFile.JPG)
 <br />
 
 View and manage your albums by clicking the Albums tab.
-![Flickr Album Management](https://github.com/UBC-LFS/lfs-tlef-flickr/blob/master/read_me_assets/flickrAlbumManagement.jpg)
+![Flickr Album Management](https://github.com/UBC-LFS/lfs-tlef-flickr/blob/master/src/assets/flickrAlbumManagement.jpg)
 <br /><br />
 
 ## Uploading Images to Flickr Website
 Click the upload Icon located at the top of the website:<br />
-![Image Upload Button](https://github.com/UBC-LFS/lfs-tlef-flickr/blob/master/read_me_assets/flickrImageUploadButton.JPG)
+![Image Upload Button](https://github.com/UBC-LFS/lfs-tlef-flickr/blob/master/src/assets/flickrImageUploadButton.JPG)
 <br />
 
 Follow the instructions to upload the images. You can either drag the images into the web browser, or click the 'Choose photos and videos to upload' button to browse through your computer files.
 <br /><br />
 
-![Flickr Upload Highlight](https://github.com/UBC-LFS/lfs-tlef-flickr/blob/master/read_me_assets/flickrImageDrag2.jpg)
+![Flickr Upload Highlight](https://github.com/UBC-LFS/lfs-tlef-flickr/blob/master/src/assets/flickrImageDrag2.jpg)
 (Optional) After adding your initial image, you can continue to add more images by dragging images into the web browser, or by clicking the 'Add' button (highlighted in green), to browse through your computer files:
 <br />
 
@@ -50,15 +50,15 @@ After you have completed, click upload photo at top right corner (highlighted in
 Flickr only supports plain text descriptions with the exception of URL links. 
 
 Flickr will automatically turn URL links into HTML code for your application to use. 
-![Flickr URL description input](https://github.com/UBC-LFS/lfs-tlef-flickr/blob/master/read_me_assets/flickrURLDescription.jpg)
+![Flickr URL description input](https://github.com/UBC-LFS/lfs-tlef-flickr/blob/master/src/assets/flickrURLDescription.jpg)
 
-![Flickr URL description](https://github.com/UBC-LFS/lfs-tlef-flickr/blob/master/read_me_assets/flickrURLHyperlink.jpg)
+![Flickr URL description](https://github.com/UBC-LFS/lfs-tlef-flickr/blob/master/src/assets/flickrURLHyperlink.jpg)
 
-![Flickr URL description](https://github.com/UBC-LFS/lfs-tlef-flickr/blob/master/read_me_assets/flickrURLApp.jpg)
+![Flickr URL description](https://github.com/UBC-LFS/lfs-tlef-flickr/blob/master/src/assets/flickrURLApp.jpg)
 
 If you would like hyperlinks in the photo description, **please leave the HTML untouched**. 
 
-![Flickr URL HTML Description](https://github.com/UBC-LFS/lfs-tlef-flickr/blob/master/read_me_assets/flickrURLHTML.jpg)
+![Flickr URL HTML Description](https://github.com/UBC-LFS/lfs-tlef-flickr/blob/master/src/assets/flickrURLHTML.jpg)
 
 ## Tagging Guidelines
 
@@ -70,7 +70,7 @@ Best practices for tags:
 
 The application will display tags in order of highest number of photos to lowest: 
 
-![Flickr Tags](https://github.com/UBC-LFS/lfs-tlef-flickr/blob/master/read_me_assets/flickrTagging.jpg)
+![Flickr Tags](https://github.com/UBC-LFS/lfs-tlef-flickr/blob/master/src/assets/flickrTagging.jpg)
 
 
 # Google Sheets Guide
@@ -89,7 +89,7 @@ Your Google sheets will only have two columns: Term and Definitions. Please type
 
 Example: 
 
-![Google Sheets](https://github.com/UBC-LFS/lfs-tlef-flickr/blob/master/read_me_assets/sheetsDefinitions.jpg) 
+![Google Sheets](https://github.com/UBC-LFS/lfs-tlef-flickr/blob/master/src/assets/sheetsDefinitions.jpg) 
 
 ## Styling Guideline
 
