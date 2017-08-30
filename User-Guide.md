@@ -49,6 +49,7 @@ After you have completed, click upload photo at top right corner (highlighted in
 Navigate to individual photos by clicking on the _Photosteam_ tab or select a album in the _Albums_ tab (click on _You_ on the flickr bar), then click on a image to view image detail. This will take you to the page where you can view and edit information (tagging, description, privacy, remove image, etc) about the image.
 **Deleting Individual Images:**
 Select the edit icon and click delete to remove the image (highlighted in red).
+
 ![Flickr Delete Image](https://github.com/UBC-LFS/lfs-tlef-flickr/blob/master/src/assets/flickrImageDelete1.JPG)
 <br />
 
