@@ -53,6 +53,10 @@ Select the edit icon and click delete to remove the image (highlighted in red).
 ![Flickr Delete Image](https://github.com/UBC-LFS/lfs-tlef-flickr/blob/master/src/assets/flickrImageDelete1.JPG)
 <br />
 
+## Deleting Albums
+Select _ALbums_ tag, hover on a album and click on the trash bin icon to remove the Album. A message should pop up saying that deleting the album **WILL NOT** remove images inside the album.
+<br />
+
 ## Camera Roll
 You can access the _Camera Roll_ tab on the _You_ tab on the flickr navigation bar. Camera Roll gives you the ability to work with multiple images at once including:
 - **deleting multiple images**
