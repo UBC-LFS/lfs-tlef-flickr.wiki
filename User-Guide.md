@@ -53,7 +53,10 @@ Select the edit icon and click delete to remove the image (highlighted in red).
 <br />
 
 ## Camera Roll
-You can access the _Camera Roll_ tab on the _You_ tab on the flickr navigation bar. Camera Roll gives you the ability to work with multiple images at once including **deleting multiple images**, **adding images to album**, or **change the tagging, description, and privacy of multiple images**.
+You can access the _Camera Roll_ tab on the _You_ tab on the flickr navigation bar. Camera Roll gives you the ability to work with multiple images at once including:
+- **deleting multiple images**
+- **adding images to album**
+- **change the tagging, description, and privacy of multiple images**.
 
 
 ## Description Guidelines
