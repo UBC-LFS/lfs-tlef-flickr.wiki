@@ -45,6 +45,17 @@ Choose album or albums you want images to be included and click done, or create 
 After you have completed, click upload photo at top right corner (highlighted in red).
 <br />
 
+## Editing Images
+Navigate to individual photos by clicking on the _Photosteam_ tab or select a album in the _Albums_ tab (click on _You_ on the flickr bar), then click on a image to view image detail. This will take you to the page where you can view and edit information (tagging, description, privacy, remove image, etc) about the image.
+**Deleting Individual Images:**
+Select the edit icon and click delete to remove the image (highlighted in red).
+
+<br />
+
+## Camera Roll
+You can access the _Camera Roll_ tab on the _You_ tab on the flickr navigation bar. Camera Roll gives you the ability to work with multiple images at once including **deleting multiple images**, **adding images to album**, or **change the tagging, description, and privacy of multiple images**.
+
+
 ## Description Guidelines
 
 Flickr only supports plain text descriptions with the exception of URL links. 
