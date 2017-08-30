@@ -57,12 +57,15 @@ You can access the _Camera Roll_ tab on the _You_ tab on the flickr navigation b
 - **deleting multiple images**
 - **adding images to album**
 - **change the tagging, description, and privacy of multiple images**.
-<br />
-**Selecting Multiple Images:**
 
-You can select multiple images by left clicking on the images or by click and dragging mouse over multiple images.
+**Selecting Multiple Images**:
+You can select multiple images by left clicking on the images or by click and dragging mouse over multiple images. Selected images will have a check mark on them (highlighted in orange) and will also be shown in the thumbnail. 
 
+**Unselecting Images**:
+Unselect images by clicking them again or by clicking _Clear selection_ on the thumbnail (highlighted in red).
 
+**WARNING:**
+If you choose to edit description of multiple images, it will overwrite the description that may exist on individual images.
 
 ## Description Guidelines
 
