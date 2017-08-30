@@ -54,7 +54,7 @@ Select the edit icon and click delete to remove the image (highlighted in red).
 <br />
 
 ## Deleting Albums
-Select _ALbums_ tag, hover on a album and click on the trash bin icon to remove the Album. A message should pop up saying that deleting the album **WILL NOT** remove images inside the album.
+Select _Albums_ tag, hover on a album and click on the trash bin icon to remove the Album. A message should pop up saying that deleting the album **WILL NOT** remove images inside the album.
 <br />
 
 ## Camera Roll
